@@ -20,3 +20,4 @@ res://scripts/map_generator.gd
 res://scripts/autoload/event_bus.gd
 res://scripts/main.gd
 res://scripts/main_menu.gd
+res://scripts/recipe_data.gd
